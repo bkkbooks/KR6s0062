@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6s0062/C/v1
+canonical_location: https://kanripo.org/bkk/KR6s0062/C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御製詮源歌
+  identifiers:
+    krp: KR6s0062
+    cbeta: C073n1680
+    cbeta_old_id: C073n1680
+    authorityid: CA0007995
+    json_key: C1680
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/C/C073/C073n1680.xml
+    old_id: C073n1680
+  edition:
+    short: C
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0062_000-C.yaml, hash: 'sha256:7c2467a84ac34a847a1696077f8cf916da5c26e15da55005015fbf5215a7117d'}
+  - {seq: 1, filename: KR6s0062_001-C.yaml, hash: 'sha256:905db1f962338b2038421837d1bab8b185aad49fdf4ed7f34a79b4b904d93de0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0062_000-C.markers.yaml, hash: 'sha256:a4bd5be3807bcec1f0ab5ed019d4287c5dd2c75e9b8648097fe884b43bb0776f'}
+  - {seq: 1, role: markers, filename: assets/KR6s0062_001-C.markers.yaml, hash: 'sha256:42ba53350836e5f8d3b3aaac2e889766c456e52a6e4082b46b1ab555c33509a7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0062_C_001-juan-start
+    span:
+    - body
+    - 0
+    - 4436
+  label: 御製詮源歌　　　　宗
+  type: juan
+  level: 1
+hash: sha256:70371f7246fb85e040adf0617b4acd1af6630af66f5e63d0a1b73fb6ed39959c

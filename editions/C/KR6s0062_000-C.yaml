@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0062/c/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御製詮源歌
+  edition:
+    short: c
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/C/C073/C073n1680.xml
+    old_id: C073n1680
+hash: sha256:7c2467a84ac34a847a1696077f8cf916da5c26e15da55005015fbf5215a7117d
