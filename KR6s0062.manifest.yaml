@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0062_000.yaml, hash: 'sha256:7c2467a84ac34a847a1696077f8cf916da5c26e15da55005015fbf5215a7117d'}
-  - {seq: 1, filename: KR6s0062_001.yaml, hash: 'sha256:bc4a498dfe59ef70bb2a8e509e79bbf875720dbc39a698232814468f85f6ccf3'}
+  - {seq: 1, filename: KR6s0062_001.yaml, hash: 'sha256:905db1f962338b2038421837d1bab8b185aad49fdf4ed7f34a79b4b904d93de0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0062_001.markers.yaml, hash: 'sha256:6c050b0038f3826873399da2f91f705bc4586c19373bccee176313df2c589e1b'}
+  - {seq: 0, role: markers, filename: assets/KR6s0062_000.markers.yaml, hash: 'sha256:0665284ce423fed5782e68fd6279a8cddf543c6bc5d6e86eb48ff520f90bd620'}
+  - {seq: 1, role: markers, filename: assets/KR6s0062_001.markers.yaml, hash: 'sha256:439cb533ee22cbce3ac06eca412bfa8f538af2bdfa3c001eef79b28cc6cc15b5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 御製詮源歌　　　　宗
   type: juan
   level: 1
-hash: sha256:3a8a9b4d1ee469def8c12a68404b387c81333379a4dd6f779091393664ce843d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0be5eac5e0364e93d7656794fd520ea4171aea331b383b0f7c15f38d882732b6
